@@ -26,4 +26,4 @@
 To get started with the Berachain-BGT-Yield-Optimizer, download the latest stable version and access the automated setup tools via the releases page:
 
 👉 **[Go to Releases](../../releases)**
-                                                              
+                                                               
